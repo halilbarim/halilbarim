@@ -8,6 +8,12 @@
   <a href="https://halilbarim.com/links/"><img src="assets/btn-links.svg" height="36" alt="All links"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.instagram.com/halilbarimdev/">Instagram</a> ·
+  <a href="https://www.threads.com/@halilbarimdev">Threads</a> ·
+  <a href="https://medium.com/@halilbarim">Medium</a>
+</p>
+
 ## What I build
 
 I'm an AI engineer in Denizli, Türkiye. I build agent infrastructure: memory that outlives the session, tool access over MCP, and an approval step before anything critical.
